@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "${modId}",
+    "name": "${modName}",
+    "description": "Client-side IC2 crop name and GGR disclosure in WAILA and seed tooltips.",
+    "version": "${modVersion}",
+    "mcversion": "${minecraftVersion}",
+    "authorList": [],
+    "dependencies": ["Waila", "IC2", "wailaplugins"]
+  }
+]

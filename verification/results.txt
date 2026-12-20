@@ -1,0 +1,437 @@
+PASS: 32768 triples x 3 formulas, rounding, 8 invalid expressions
+PASS gold disclosure without a label
+PASS WAILA body registration
+PASS unscanned name and GGR
+PASS growth plus gain and separate resistance
+PASS scan level 1
+PASS scan level 2
+PASS scan level 3
+PASS fully scanned original tooltip
+PASS existing unscanned tooltip deduplication
+PASS repeated disclosure deduplication
+PASS pending field growth
+PASS pending field gain
+PASS pending field resistance
+PASS nonnumeric field
+PASS client fallback waits for server aliases
+PASS legitimate zero attributes
+PASS growth 24 disclosed line is entirely gold
+PASS existing red row recolored without duplication
+PASS known attribute colors
+PASS growth 23 color
+PASS maximum GGR sum
+PASS name switch
+PASS stats switch
+PASS master switch
+PASS empty and cross crop sticks
+PASS noncrop target
+PASS absent NBT
+PASS existing weed warning
+PASS weed GGR suppression at scan 0
+PASS weed GGR suppression at scan 1
+PASS weed GGR suppression at scan 2
+PASS weed GGR suppression at scan 3
+PASS weed GGR suppression at scan 4
+PASS weed identification uses the actual crop type
+PASS provider pass-through contracts
+PASS 35 behavior checks on the real Minecraft/WAILA/IC2 API classpath
+PASS Forge tooltip subscription
+PASS seed scan 0 name, four rows and NBT integrity
+PASS seed scan 1 name, four rows and NBT integrity
+PASS seed scan 2 name, four rows and NBT integrity
+PASS seed scan 3 name, four rows and NBT integrity
+PASS scan 4 native attributes with a separate idempotent Tt row
+PASS known seed total refresh
+PASS scan 4 Tt placement before other details
+PASS Tt placement after native attributes with spaces
+PASS legacy unspaced Tt updated without duplication
+PASS repeated tooltip name and values deduplication
+PASS unknown seed name placement
+PASS missing seed field scan
+PASS nonnumeric seed field scan
+PASS missing seed field growth
+PASS nonnumeric seed field growth
+PASS missing seed field gain
+PASS nonnumeric seed field gain
+PASS missing seed field resistance
+PASS nonnumeric seed field resistance
+PASS legitimate zero seed attributes and total
+PASS maximum seed attributes and total 93 stay gold
+PASS invalid scan level
+PASS unregistered seed identity
+PASS missing seed identity
+PASS legacy numeric seed identity
+PASS missing seed NBT
+PASS nonseed item
+PASS empty item stack
+PASS weed seed suppression at scan 0
+PASS weed seed suppression at scan 1
+PASS weed seed suppression at scan 2
+PASS weed seed suppression at scan 3
+PASS weed seed suppression at scan 4
+PASS weed seed suppression with spaced attributes
+PASS crop registry initialization boundary
+PASS 36 seed tooltip checks on the real Forge/IC2 API classpath
+PASS formula {gr}+{ga}|{re}
+PASS formula {gr}+{ga}*0.8|{re}
+PASS formula ({gr}+{ga})*0.8|{re}
+PASS formula {gr}+{ga}+{re}
+PASS formula {GR}|{Ga}|{RE}
+PASS formula ({gr}-{ga})/3|-.8
+PASS formula 1/6|2/3
+PASS formula 0|0
+PASS formula {gr}+{ga}|{re}
+PASS invalid formula rejected:
+PASS invalid formula rejected: 1|
+PASS invalid formula rejected: |1
+PASS invalid formula rejected: 1||2
+PASS invalid formula rejected: {ge}
+PASS invalid formula rejected: {gr
+PASS invalid formula rejected: (1+2
+PASS invalid formula rejected: 1..2
+PASS invalid formula rejected: 1/0
+PASS invalid formula rejected: 1+'+'+2
+PASS oversized formula rejected
+PASS Forge mod config entry points
+PASS configuration screen shows weighted preview
+PASS configuration screen disables invalid save
+PASS configuration screen presets and preview
+PASS default configuration and output
+PASS save and reload formula
+PASS invalid save preserves active and saved formula
+PASS per-crop division by zero uses default
+PASS invalid external configuration falls back and stays editable
+PASS unknown seed weighted formula and repeat
+PASS WAILA uses the same weighted formula
+PASS scanned seed uses the same weighted formula
+PASS new settings apply immediately without duplicate totals
+PASS weed suppresses fractional and split total
+PASS 34 formula and configuration checks
+PASS 79 bundled supplementary keys parsed by Minecraft
+PASS actual crop name and translated display Acacia Bonsai
+PASS native scanned seed title Acacia Bonsai
+PASS unknown seed gold disclosure and NBT Acacia Bonsai
+PASS WAILA translated disclosure Acacia Bonsai
+PASS actual crop name and translated display Aluminium Oreberry
+PASS native scanned seed title Aluminium Oreberry
+PASS unknown seed gold disclosure and NBT Aluminium Oreberry
+PASS WAILA translated disclosure Aluminium Oreberry
+PASS actual crop name and translated display Ardite Berry
+PASS native scanned seed title Ardite Berry
+PASS unknown seed gold disclosure and NBT Ardite Berry
+PASS WAILA translated disclosure Ardite Berry
+PASS actual crop name and translated display Artichoke
+PASS native scanned seed title Artichoke
+PASS unknown seed gold disclosure and NBT Artichoke
+PASS WAILA translated disclosure Artichoke
+PASS actual crop name and translated display Bamboo
+PASS native scanned seed title Bamboo
+PASS unknown seed gold disclosure and NBT Bamboo
+PASS WAILA translated disclosure Bamboo
+PASS actual crop name and translated display Barley
+PASS native scanned seed title Barley
+PASS unknown seed gold disclosure and NBT Barley
+PASS WAILA translated disclosure Barley
+PASS actual crop name and translated display Belladonna
+PASS native scanned seed title Belladonna
+PASS unknown seed gold disclosure and NBT Belladonna
+PASS WAILA translated disclosure Belladonna
+PASS actual crop name and translated display Berry
+PASS native scanned seed title Berry
+PASS unknown seed gold disclosure and NBT Berry
+PASS WAILA translated disclosure Berry
+PASS actual crop name and translated display Birch Bonsai
+PASS native scanned seed title Birch Bonsai
+PASS unknown seed gold disclosure and NBT Birch Bonsai
+PASS WAILA translated disclosure Birch Bonsai
+PASS actual crop name and translated display Black Stonelilly
+PASS native scanned seed title Black Stonelilly
+PASS unknown seed gold disclosure and NBT Black Stonelilly
+PASS WAILA translated disclosure Black Stonelilly
+PASS actual crop name and translated display Blackberry
+PASS native scanned seed title Blackberry
+PASS unknown seed gold disclosure and NBT Blackberry
+PASS WAILA translated disclosure Blackberry
+PASS actual crop name and translated display Blightberry
+PASS native scanned seed title Blightberry
+PASS unknown seed gold disclosure and NBT Blightberry
+PASS WAILA translated disclosure Blightberry
+PASS actual crop name and translated display Blue Glowshroom
+PASS native scanned seed title Blue Glowshroom
+PASS unknown seed gold disclosure and NBT Blue Glowshroom
+PASS WAILA translated disclosure Blue Glowshroom
+PASS actual crop name and translated display Blueberry
+PASS native scanned seed title Blueberry
+PASS unknown seed gold disclosure and NBT Blueberry
+PASS WAILA translated disclosure Blueberry
+PASS actual crop name and translated display Cactus
+PASS native scanned seed title Cactus
+PASS unknown seed gold disclosure and NBT Cactus
+PASS WAILA translated disclosure Cactus
+PASS actual crop name and translated display Cinderpearl
+PASS native scanned seed title Cinderpearl
+PASS unknown seed gold disclosure and NBT Cinderpearl
+PASS WAILA translated disclosure Cinderpearl
+PASS actual crop name and translated display Cobalt Berry
+PASS native scanned seed title Cobalt Berry
+PASS unknown seed gold disclosure and NBT Cobalt Berry
+PASS WAILA translated disclosure Cobalt Berry
+PASS actual crop name and translated display Copper Oreberry
+PASS native scanned seed title Copper Oreberry
+PASS unknown seed gold disclosure and NBT Copper Oreberry
+PASS WAILA translated disclosure Copper Oreberry
+PASS actual crop name and translated display Cotton
+PASS native scanned seed title Cotton
+PASS unknown seed gold disclosure and NBT Cotton
+PASS WAILA translated disclosure Cotton
+PASS actual crop name and translated display Dark Oak Bonsai
+PASS native scanned seed title Dark Oak Bonsai
+PASS unknown seed gold disclosure and NBT Dark Oak Bonsai
+PASS WAILA translated disclosure Dark Oak Bonsai
+PASS actual crop name and translated display Duskberry
+PASS native scanned seed title Duskberry
+PASS unknown seed gold disclosure and NBT Duskberry
+PASS WAILA translated disclosure Duskberry
+PASS actual crop name and translated display Ember Moss
+PASS native scanned seed title Ember Moss
+PASS unknown seed gold disclosure and NBT Ember Moss
+PASS WAILA translated disclosure Ember Moss
+PASS actual crop name and translated display Essence Berry
+PASS native scanned seed title Essence Berry
+PASS unknown seed gold disclosure and NBT Essence Berry
+PASS WAILA translated disclosure Essence Berry
+PASS actual crop name and translated display Eyebulb
+PASS native scanned seed title Eyebulb
+PASS unknown seed gold disclosure and NBT Eyebulb
+PASS WAILA translated disclosure Eyebulb
+PASS actual crop name and translated display Flowering Vines
+PASS native scanned seed title Flowering Vines
+PASS unknown seed gold disclosure and NBT Flowering Vines
+PASS WAILA translated disclosure Flowering Vines
+PASS actual crop name and translated display Garlic
+PASS native scanned seed title Garlic
+PASS unknown seed gold disclosure and NBT Garlic
+PASS WAILA translated disclosure Garlic
+PASS actual crop name and translated display Garnydinia
+PASS native scanned seed title Garnydinia
+PASS unknown seed gold disclosure and NBT Garnydinia
+PASS WAILA translated disclosure Garnydinia
+PASS actual crop name and translated display Glint Weed
+PASS native scanned seed title Glint Weed
+PASS unknown seed gold disclosure and NBT Glint Weed
+PASS WAILA translated disclosure Glint Weed
+PASS actual crop name and translated display Glowflower
+PASS native scanned seed title Glowflower
+PASS unknown seed gold disclosure and NBT Glowflower
+PASS WAILA translated disclosure Glowflower
+PASS actual crop name and translated display Glowing Earth Coral
+PASS native scanned seed title Glowing Earth Coral
+PASS unknown seed gold disclosure and NBT Glowing Earth Coral
+PASS WAILA translated disclosure Glowing Earth Coral
+PASS actual crop name and translated display Glowshroom
+PASS native scanned seed title Glowshroom
+PASS unknown seed gold disclosure and NBT Glowshroom
+PASS WAILA translated disclosure Glowshroom
+PASS actual crop name and translated display Gold Oreberry
+PASS native scanned seed title Gold Oreberry
+PASS unknown seed gold disclosure and NBT Gold Oreberry
+PASS WAILA translated disclosure Gold Oreberry
+PASS actual crop name and translated display Goldfish Plant
+PASS native scanned seed title Goldfish Plant
+PASS unknown seed gold disclosure and NBT Goldfish Plant
+PASS WAILA translated disclosure Goldfish Plant
+PASS actual crop name and translated display Grass
+PASS native scanned seed title Grass
+PASS unknown seed gold disclosure and NBT Grass
+PASS WAILA translated disclosure Grass
+PASS actual crop name and translated display Gray Stonelilly
+PASS native scanned seed title Gray Stonelilly
+PASS unknown seed gold disclosure and NBT Gray Stonelilly
+PASS WAILA translated disclosure Gray Stonelilly
+PASS actual crop name and translated display Green Glowshroom
+PASS native scanned seed title Green Glowshroom
+PASS unknown seed gold disclosure and NBT Green Glowshroom
+PASS WAILA translated disclosure Green Glowshroom
+PASS actual crop name and translated display Huckleberry
+PASS native scanned seed title Huckleberry
+PASS unknown seed gold disclosure and NBT Huckleberry
+PASS WAILA translated disclosure Huckleberry
+PASS actual crop name and translated display Iron Oreberry
+PASS native scanned seed title Iron Oreberry
+PASS unknown seed gold disclosure and NBT Iron Oreberry
+PASS WAILA translated disclosure Iron Oreberry
+PASS actual crop name and translated display Ivy
+PASS native scanned seed title Ivy
+PASS unknown seed gold disclosure and NBT Ivy
+PASS WAILA translated disclosure Ivy
+PASS actual crop name and translated display Jungle Bonsai
+PASS native scanned seed title Jungle Bonsai
+PASS unknown seed gold disclosure and NBT Jungle Bonsai
+PASS WAILA translated disclosure Jungle Bonsai
+PASS actual crop name and translated display Knightly Oreberry
+PASS native scanned seed title Knightly Oreberry
+PASS unknown seed gold disclosure and NBT Knightly Oreberry
+PASS WAILA translated disclosure Knightly Oreberry
+PASS actual crop name and translated display Magic Metal Berry
+PASS native scanned seed title Magic Metal Berry
+PASS unknown seed gold disclosure and NBT Magic Metal Berry
+PASS WAILA translated disclosure Magic Metal Berry
+PASS actual crop name and translated display Magical Nightshade
+PASS native scanned seed title Magical Nightshade
+PASS unknown seed gold disclosure and NBT Magical Nightshade
+PASS WAILA translated disclosure Magical Nightshade
+PASS actual crop name and translated display Maloberry
+PASS native scanned seed title Maloberry
+PASS unknown seed gold disclosure and NBT Maloberry
+PASS WAILA translated disclosure Maloberry
+PASS actual crop name and translated display Mana Bean
+PASS native scanned seed title Mana Bean
+PASS unknown seed gold disclosure and NBT Mana Bean
+PASS WAILA translated disclosure Mana Bean
+PASS actual crop name and translated display Mandragora
+PASS native scanned seed title Mandragora
+PASS unknown seed gold disclosure and NBT Mandragora
+PASS WAILA translated disclosure Mandragora
+PASS actual crop name and translated display Moss
+PASS native scanned seed title Moss
+PASS unknown seed gold disclosure and NBT Moss
+PASS WAILA translated disclosure Moss
+PASS actual crop name and translated display Nether Stonelilly
+PASS native scanned seed title Nether Stonelilly
+PASS unknown seed gold disclosure and NBT Nether Stonelilly
+PASS WAILA translated disclosure Nether Stonelilly
+PASS actual crop name and translated display Oak Bonsai
+PASS native scanned seed title Oak Bonsai
+PASS unknown seed gold disclosure and NBT Oak Bonsai
+PASS WAILA translated disclosure Oak Bonsai
+PASS actual crop name and translated display Papyrus
+PASS native scanned seed title Papyrus
+PASS unknown seed gold disclosure and NBT Papyrus
+PASS WAILA translated disclosure Papyrus
+PASS actual crop name and translated display Primordial Berry
+PASS native scanned seed title Primordial Berry
+PASS unknown seed gold disclosure and NBT Primordial Berry
+PASS WAILA translated disclosure Primordial Berry
+PASS actual crop name and translated display Purple Glowshroom
+PASS native scanned seed title Purple Glowshroom
+PASS unknown seed gold disclosure and NBT Purple Glowshroom
+PASS WAILA translated disclosure Purple Glowshroom
+PASS actual crop name and translated display Raspberry
+PASS native scanned seed title Raspberry
+PASS unknown seed gold disclosure and NBT Raspberry
+PASS WAILA translated disclosure Raspberry
+PASS actual crop name and translated display Red Stonelilly
+PASS native scanned seed title Red Stonelilly
+PASS unknown seed gold disclosure and NBT Red Stonelilly
+PASS WAILA translated disclosure Red Stonelilly
+PASS actual crop name and translated display Saguaro Cactus
+PASS native scanned seed title Saguaro Cactus
+PASS unknown seed gold disclosure and NBT Saguaro Cactus
+PASS WAILA translated disclosure Saguaro Cactus
+PASS actual crop name and translated display Shimmerleaf
+PASS native scanned seed title Shimmerleaf
+PASS unknown seed gold disclosure and NBT Shimmerleaf
+PASS WAILA translated disclosure Shimmerleaf
+PASS actual crop name and translated display Skyberry
+PASS native scanned seed title Skyberry
+PASS unknown seed gold disclosure and NBT Skyberry
+PASS WAILA translated disclosure Skyberry
+PASS actual crop name and translated display Snowbell
+PASS native scanned seed title Snowbell
+PASS unknown seed gold disclosure and NBT Snowbell
+PASS WAILA translated disclosure Snowbell
+PASS actual crop name and translated display Space Plant
+PASS native scanned seed title Space Plant
+PASS unknown seed gold disclosure and NBT Space Plant
+PASS WAILA translated disclosure Space Plant
+PASS actual crop name and translated display Spanish Moss
+PASS native scanned seed title Spanish Moss
+PASS unknown seed gold disclosure and NBT Spanish Moss
+PASS WAILA translated disclosure Spanish Moss
+PASS actual crop name and translated display Spruce Bonsai
+PASS native scanned seed title Spruce Bonsai
+PASS unknown seed gold disclosure and NBT Spruce Bonsai
+PASS WAILA translated disclosure Spruce Bonsai
+PASS actual crop name and translated display Stingberry
+PASS native scanned seed title Stingberry
+PASS unknown seed gold disclosure and NBT Stingberry
+PASS WAILA translated disclosure Stingberry
+PASS actual crop name and translated display Strawberry
+PASS native scanned seed title Strawberry
+PASS unknown seed gold disclosure and NBT Strawberry
+PASS WAILA translated disclosure Strawberry
+PASS actual crop name and translated display Sugar Beet
+PASS native scanned seed title Sugar Beet
+PASS unknown seed gold disclosure and NBT Sugar Beet
+PASS WAILA translated disclosure Sugar Beet
+PASS actual crop name and translated display Thornvines
+PASS native scanned seed title Thornvines
+PASS unknown seed gold disclosure and NBT Thornvines
+PASS WAILA translated disclosure Thornvines
+PASS actual crop name and translated display Tin Oreberry
+PASS native scanned seed title Tin Oreberry
+PASS unknown seed gold disclosure and NBT Tin Oreberry
+PASS WAILA translated disclosure Tin Oreberry
+PASS actual crop name and translated display Torchberry
+PASS native scanned seed title Torchberry
+PASS unknown seed gold disclosure and NBT Torchberry
+PASS WAILA translated disclosure Torchberry
+PASS actual crop name and translated display Turnip
+PASS native scanned seed title Turnip
+PASS unknown seed gold disclosure and NBT Turnip
+PASS WAILA translated disclosure Turnip
+PASS actual crop name and translated display Vines
+PASS native scanned seed title Vines
+PASS unknown seed gold disclosure and NBT Vines
+PASS WAILA translated disclosure Vines
+PASS actual crop name and translated display Waterlilly
+PASS native scanned seed title Waterlilly
+PASS unknown seed gold disclosure and NBT Waterlilly
+PASS WAILA translated disclosure Waterlilly
+PASS actual crop name and translated display White Stonelilly
+PASS native scanned seed title White Stonelilly
+PASS unknown seed gold disclosure and NBT White Stonelilly
+PASS WAILA translated disclosure White Stonelilly
+PASS actual crop name and translated display Wild Carrots
+PASS native scanned seed title Wild Carrots
+PASS unknown seed gold disclosure and NBT Wild Carrots
+PASS WAILA translated disclosure Wild Carrots
+PASS actual crop name and translated display Wolf's Bane
+PASS native scanned seed title Wolf's Bane
+PASS unknown seed gold disclosure and NBT Wolf's Bane
+PASS WAILA translated disclosure Wolf's Bane
+PASS actual crop name and translated display Yellow Stonelilly
+PASS native scanned seed title Yellow Stonelilly
+PASS unknown seed gold disclosure and NBT Yellow Stonelilly
+PASS WAILA translated disclosure Yellow Stonelilly
+PASS actual crop name and translated display Hemp
+PASS native scanned seed title Hemp
+PASS unknown seed gold disclosure and NBT Hemp
+PASS WAILA translated disclosure Hemp
+PASS actual crop name and translated display cyprium
+PASS native scanned seed title cyprium
+PASS unknown seed gold disclosure and NBT cyprium
+PASS WAILA translated disclosure cyprium
+PASS actual crop name and translated display plumbiscus
+PASS native scanned seed title plumbiscus
+PASS unknown seed gold disclosure and NBT plumbiscus
+PASS WAILA translated disclosure plumbiscus
+PASS actual crop name and translated display shining
+PASS native scanned seed title shining
+PASS unknown seed gold disclosure and NBT shining
+PASS WAILA translated disclosure shining
+PASS actual crop name and translated display stagnium
+PASS native scanned seed title stagnium
+PASS unknown seed gold disclosure and NBT stagnium
+PASS WAILA translated disclosure stagnium
+PASS GT already-translated display names
+PASS scanned WAILA localization, colors and dedup at scan 1
+PASS scanned WAILA localization, colors and dedup at scan 2
+PASS scanned WAILA localization, colors and dedup at scan 3
+PASS scanned WAILA localization, colors and dedup at scan 4
+PASS previous gold name row localized once
+PASS WAILA cropName toggle respected
+PASS Chinese weed name preserves GGR suppression
+PASS language reload retains English raw name
+PASS language reload picks up Chinese without a cached name
+PASS 327 translation checks with actual installed crop classes

@@ -1,0 +1,105 @@
+# GTNH Crop Lens - supplementary Simplified Chinese crop names
+# Credits: Kiwi233/Translation-of-GTNH contributors. See TRANSLATIONS.md.
+# Translation portions follow upstream CC-BY-NC-SA (version unspecified upstream).
+# Original IC2/Crops++ display keys also translate native scanned seed titles.
+
+# Crops++
+Acacia Bonsai=盆栽金合欢
+Aluminium Oreberry=铝矿莓
+Ardite Berry=阿迪特矿莓
+Artichoke=水洋蓟
+Bamboo=竹子
+Barley=大麦
+Belladonna=颠茄
+Berry=浆果
+Birch Bonsai=盆栽白桦
+Black Stonelilly=黑花岗莲
+Blackberry=黑莓
+Blightberry=枯萎莓
+Blue Glowshroom=蓝色荧光菇
+Blueberry=蓝莓
+Cactus=仙人掌
+Cinderpearl=火焰草
+Cobalt Berry=钴矿莓
+Copper Oreberry=铜矿莓
+Cotton=棉花
+Dark Oak Bonsai=盆栽深色橡树
+Duskberry=黄昏莓
+Ember Moss=安博苔藓
+Essence Berry=精华莓
+Eyebulb=眼球花
+Flowering Vines=开花藤蔓
+Garlic=大蒜
+Garnydinia=石榴石草
+Glint Weed=闪烁草
+Glowflower=夜光花
+Glowing Earth Coral=夜光珊瑚
+Glowshroom=荧光菇
+Gold Oreberry=金矿莓
+Goldfish Plant=金鱼草
+Grass=草
+Gray Stonelilly=石莲
+Green Glowshroom=绿色荧光菇
+Huckleberry=黑木果
+Iron Oreberry=铁矿莓
+Ivy=常春藤
+Jungle Bonsai=盆栽丛林树
+Knightly Oreberry=骑士金属矿莓
+Magic Metal Berry=魔法金属浆果
+Magical Nightshade=魔力夜颠茄
+Maloberry=桑葚
+Mana Bean=魔豆
+Mandragora=曼德拉草
+Moss=苔藓
+Nether Stonelilly=地狱岩莲
+Oak Bonsai=盆栽橡树
+Papyrus=纸莎草
+Primordial Berry=元始浆果
+Purple Glowshroom=紫色荧光菇
+Raspberry=树莓
+Red Stonelilly=红花岗莲
+Saguaro Cactus=巨型仙人掌
+Shimmerleaf=水银花
+Skyberry=天莓
+Snowbell=雪铃花
+Space Plant=空间之花
+Spanish Moss=寄生藤
+Spruce Bonsai=盆栽云杉
+Stingberry=刺莓
+Strawberry=草莓
+Sugar Beet=甜菜
+Thornvines=荊藤
+Tin Oreberry=锡矿莓
+Torchberry=火炬浆果
+Turnip=芜菁
+Vines=藤蔓
+Waterlilly=睡莲
+White Stonelilly=大理莲
+Wild Carrots=野萝卜
+Wolf's Bane=狼毒草
+Yellow Stonelilly=末地石莲
+
+# GT++
+Hemp=汉麻
+
+# IC2
+ic2.crop.cyprium=铜叶草
+ic2.crop.plumbiscus=铅叶草
+ic2.crop.shining=银叶草
+ic2.crop.stagnium=锡叶草
+
+# Total formula configuration
+key.categories.gtnhcropinfo=GTNH Crop Lens
+key.gtnhcropinfo.config=打开总值设置
+gtnhcropinfo.config.title=作物总值设置
+gtnhcropinfo.config.variables={gr} 生长    {ga} 产量    {re} 抗性
+gtnhcropinfo.config.operators=可使用 +  -  *  / 和括号进行计算
+gtnhcropinfo.config.separator=用 | 分隔计算结果，显示为加号
+gtnhcropinfo.config.example=例如 {gr}+{ga}*0.8|{re}
+gtnhcropinfo.config.preview=示例 5 / 6 / 7: 
+gtnhcropinfo.config.invalid=公式无效，或示例中出现除零
+gtnhcropinfo.config.rounding=最多保留三位小数，除零时使用默认规则
+gtnhcropinfo.config.preset_split=默认 11+7
+gtnhcropinfo.config.preset_sum=总和 18
+gtnhcropinfo.config.save=保存
+gtnhcropinfo.config.cancel=取消

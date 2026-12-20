@@ -1,0 +1,13 @@
+plugins {
+    id 'com.gtnewhorizons.gtnhconvention'
+}
+
+version = '1.6.0'
+ext.modVersion = version
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(8)
+        vendor = JvmVendorSpec.ADOPTIUM
+    }
+}

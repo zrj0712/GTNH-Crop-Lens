@@ -1,0 +1,11 @@
+allprojects {
+    afterEvaluate {
+        tasks.register('writeVerificationClasspath') {
+            doLast {
+                project.file('build/verification').mkdirs()
+                project.file('build/verification/classpath.txt').text = project.sourceSets.main.compileClasspath.asPath +
+                    File.pathSeparator + project.sourceSets.main.output.asPath
+            }
+        }
+    }
+}

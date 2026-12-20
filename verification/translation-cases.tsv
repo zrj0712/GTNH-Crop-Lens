@@ -1,0 +1,79 @@
+Acacia Bonsai	Acacia Bonsai	盆栽金合欢	com.github.bartimaeusnek.cropspp.crops.cpp.Bonsais$InternalVanillaBonsais	name	Acacia
+Aluminium Oreberry	Aluminium Oreberry	铝矿莓	com.github.bartimaeusnek.cropspp.crops.TConstruct.AluminiumOreBerryCrop		
+Ardite Berry	Ardite Berry	阿迪特矿莓	com.github.bartimaeusnek.cropspp.crops.cpp.ArditeBerryCrop		
+Artichoke	Artichoke	水洋蓟	com.github.bartimaeusnek.cropspp.crops.witchery.WaterArtichokeCrop		
+Bamboo	Bamboo	竹子	com.github.bartimaeusnek.cropspp.crops.BoP.Bamboo		
+Barley	Barley	大麦	com.github.bartimaeusnek.cropspp.crops.natura.BarleyCrop		
+Belladonna	Belladonna	颠茄	com.github.bartimaeusnek.cropspp.crops.witchery.BelladonnaCrop		
+Berry	Berry	浆果	com.github.bartimaeusnek.cropspp.crops.BoP.BoPBerryCrop		
+Birch Bonsai	Birch Bonsai	盆栽白桦	com.github.bartimaeusnek.cropspp.crops.cpp.Bonsais$InternalVanillaBonsais	name	Birch
+Black Stonelilly	Black Stonelilly	黑花岗莲	com.github.bartimaeusnek.cropspp.crops.gregtechCrops.StonelillyCrop	color	Black
+Blackberry	Blackberry	黑莓	com.github.bartimaeusnek.cropspp.crops.natura.BlackberryCrop		
+Blightberry	Blightberry	枯萎莓	com.github.bartimaeusnek.cropspp.crops.natura.nether.BlightberryCrop		
+Blue Glowshroom	Blue Glowshroom	蓝色荧光菇	com.github.bartimaeusnek.cropspp.crops.natura.nether.BasicNetherShroomCrop	name	Blue Glowshroom
+Blueberry	Blueberry	蓝莓	com.github.bartimaeusnek.cropspp.crops.natura.BlueberryCrop		
+Cactus	Cactus	仙人掌	com.github.bartimaeusnek.cropspp.crops.cpp.CactiCrop		
+Cinderpearl	Cinderpearl	火焰草	com.github.bartimaeusnek.cropspp.crops.TC.CinderpearlCrop		
+Cobalt Berry	Cobalt Berry	钴矿莓	com.github.bartimaeusnek.cropspp.crops.cpp.CobaltBerryCrop		
+Copper Oreberry	Copper Oreberry	铜矿莓	com.github.bartimaeusnek.cropspp.crops.TConstruct.CopperOreBerryCrop		
+Cotton	Cotton	棉花	com.github.bartimaeusnek.cropspp.crops.natura.CottonCrop		
+Dark Oak Bonsai	Dark Oak Bonsai	盆栽深色橡树	com.github.bartimaeusnek.cropspp.crops.cpp.Bonsais$InternalVanillaBonsais	name	Dark Oak
+Duskberry	Duskberry	黄昏莓	com.github.bartimaeusnek.cropspp.crops.natura.nether.DuskberryCrop		
+Ember Moss	Ember Moss	安博苔藓	com.github.bartimaeusnek.cropspp.crops.witchery.EmberMossCrop		
+Essence Berry	Essence Berry	精华莓	com.github.bartimaeusnek.cropspp.crops.TConstruct.EssenceOreBerryCrop		
+Eyebulb	Eyebulb	眼球花	com.github.bartimaeusnek.cropspp.crops.BoP.EyebulbCrop		
+Flowering Vines	Flowering Vines	开花藤蔓	com.github.bartimaeusnek.cropspp.crops.BoP.FloweringVinesCrop		
+Garlic	Garlic	大蒜	com.github.bartimaeusnek.cropspp.crops.witchery.GarlicCrop		
+Garnydinia	Garnydinia	石榴石草	com.github.bartimaeusnek.cropspp.crops.gregtechCrops.GarnydniaCrop		
+Glint Weed	Glint Weed	闪烁草	com.github.bartimaeusnek.cropspp.crops.witchery.GlintWeedCrop		
+Glowflower	Glowflower	夜光花	com.github.bartimaeusnek.cropspp.crops.BoP.GlowflowerCrop		
+Glowing Earth Coral	Glowing Earth Coral	夜光珊瑚	com.github.bartimaeusnek.cropspp.crops.BoP.GlowingCoralCrop		
+Glowshroom	Glowshroom	荧光菇	com.github.bartimaeusnek.cropspp.crops.natura.nether.BasicNetherShroomCrop	name	Glowshroom
+Gold Oreberry	Gold Oreberry	金矿莓	com.github.bartimaeusnek.cropspp.crops.TConstruct.GoldOreBerryCrop		
+Goldfish Plant	Goldfish Plant	金鱼草	com.github.bartimaeusnek.cropspp.crops.cpp.GoldfishCrop		
+Grass	Grass	草	com.github.bartimaeusnek.cropspp.crops.cpp.GrassCrop		
+Gray Stonelilly	Gray Stonelilly	石莲	com.github.bartimaeusnek.cropspp.crops.gregtechCrops.StonelillyCrop	color	Gray
+Green Glowshroom	Green Glowshroom	绿色荧光菇	com.github.bartimaeusnek.cropspp.crops.natura.nether.BasicNetherShroomCrop	name	Green Glowshroom
+Huckleberry	Huckleberry	黑木果	com.github.bartimaeusnek.cropspp.crops.cpp.HuckleberryCrop		
+Iron Oreberry	Iron Oreberry	铁矿莓	com.github.bartimaeusnek.cropspp.crops.TConstruct.IronOreBerryCrop		
+Ivy	Ivy	常春藤	com.github.bartimaeusnek.cropspp.crops.BoP.IvyCrop		
+Jungle Bonsai	Jungle Bonsai	盆栽丛林树	com.github.bartimaeusnek.cropspp.crops.cpp.Bonsais$InternalVanillaBonsais	name	Jungle
+Knightly Oreberry	Knightly Oreberry	骑士金属矿莓	com.github.bartimaeusnek.cropspp.crops.TF.KnighmetalCrop		
+Magic Metal Berry	Magic Metal Berry	魔法金属浆果	com.github.bartimaeusnek.cropspp.crops.TC.MagicMetalBerryCrop		
+Magical Nightshade	Magical Nightshade	魔力夜颠茄	com.github.bartimaeusnek.cropspp.crops.cpp.MagicModifierCrop		
+Maloberry	Maloberry	桑葚	com.github.bartimaeusnek.cropspp.crops.natura.MaloberryCrop		
+Mana Bean	Mana Bean	魔豆	com.github.bartimaeusnek.cropspp.crops.TC.BasicManaBeanCrop		
+Mandragora	Mandragora	曼德拉草	com.github.bartimaeusnek.cropspp.crops.witchery.MandragoraCrop		
+Moss	Moss	苔藓	com.github.bartimaeusnek.cropspp.crops.TF.MossCrop		
+Nether Stonelilly	Nether Stonelilly	地狱岩莲	com.github.bartimaeusnek.cropspp.crops.gregtechCrops.StonelillyCrop	color	Nether
+Oak Bonsai	Oak Bonsai	盆栽橡树	com.github.bartimaeusnek.cropspp.crops.cpp.Bonsais$InternalVanillaBonsais	name	Oak
+Papyrus	Papyrus	纸莎草	com.github.bartimaeusnek.cropspp.crops.cpp.PapyrusCrop		
+Primordial Berry	Primordial Berry	元始浆果	com.github.bartimaeusnek.cropspp.crops.TC.PrimordialPearlBerryCrop		
+Purple Glowshroom	Purple Glowshroom	紫色荧光菇	com.github.bartimaeusnek.cropspp.crops.natura.nether.BasicNetherShroomCrop	name	Purple Glowshroom
+Raspberry	Raspberry	树莓	com.github.bartimaeusnek.cropspp.crops.natura.RaspberryCrop		
+Red Stonelilly	Red Stonelilly	红花岗莲	com.github.bartimaeusnek.cropspp.crops.gregtechCrops.StonelillyCrop	color	Red
+Saguaro Cactus	Saguaro Cactus	巨型仙人掌	com.github.bartimaeusnek.cropspp.crops.natura.SaguaroCrop		
+Shimmerleaf	Shimmerleaf	水银花	com.github.bartimaeusnek.cropspp.crops.TC.ShimmerleafCrop		
+Skyberry	Skyberry	天莓	com.github.bartimaeusnek.cropspp.crops.natura.nether.SkyberryCrop		
+Snowbell	Snowbell	雪铃花	com.github.bartimaeusnek.cropspp.crops.witchery.SnowbellCrop		
+Space Plant	Space Plant	空间之花	com.github.bartimaeusnek.cropspp.crops.cpp.SpacePlantCrop		
+Spanish Moss	Spanish Moss	寄生藤	com.github.bartimaeusnek.cropspp.crops.witchery.SpanishMossCrop		
+Spruce Bonsai	Spruce Bonsai	盆栽云杉	com.github.bartimaeusnek.cropspp.crops.cpp.Bonsais$InternalVanillaBonsais	name	Spruce
+Stingberry	Stingberry	刺莓	com.github.bartimaeusnek.cropspp.crops.natura.nether.StingberryCrop		
+Strawberry	Strawberry	草莓	com.github.bartimaeusnek.cropspp.crops.cpp.StrawberryCrop		
+Sugar Beet	Sugar Beet	甜菜	com.github.bartimaeusnek.cropspp.crops.cpp.SugarBeetCrop		
+Thornvines	Thornvines	荊藤	com.github.bartimaeusnek.cropspp.crops.natura.nether.Thornvines		
+Tin Oreberry	Tin Oreberry	锡矿莓	com.github.bartimaeusnek.cropspp.crops.TConstruct.TinOreBerryCrop		
+Torchberry	Torchberry	火炬浆果	com.github.bartimaeusnek.cropspp.crops.TF.TorchberryCrop		
+Turnip	Turnip	芜菁	com.github.bartimaeusnek.cropspp.crops.BoP.TurnipCrop		
+Vines	Vines	藤蔓	com.github.bartimaeusnek.cropspp.crops.cpp.VineCrop		
+Waterlilly	Waterlilly	睡莲	com.github.bartimaeusnek.cropspp.crops.cpp.WaterlillyCrop		
+White Stonelilly	White Stonelilly	大理莲	com.github.bartimaeusnek.cropspp.crops.gregtechCrops.StonelillyCrop	color	White
+Wild Carrots	Wild Carrots	野萝卜	com.github.bartimaeusnek.cropspp.crops.BoP.WildCarrotsCrop		
+Wolf's Bane	Wolf's Bane	狼毒草	com.github.bartimaeusnek.cropspp.crops.witchery.WolfsBaneCrop		
+Yellow Stonelilly	Yellow Stonelilly	末地石莲	com.github.bartimaeusnek.cropspp.crops.gregtechCrops.StonelillyCrop	color	Yellow
+Hemp	Hemp	汉麻	gtPlusPlus.xmod.bartcrops.crops.Crop_Hemp		
+cyprium	ic2.crop.cyprium	铜叶草	ic2.core.crop.CropCyprium		
+plumbiscus	ic2.crop.plumbiscus	铅叶草	ic2.core.crop.CropPlumbiscus		
+shining	ic2.crop.shining	银叶草	ic2.core.crop.CropShining		
+stagnium	ic2.crop.stagnium	锡叶草	ic2.core.crop.CropStagnium		

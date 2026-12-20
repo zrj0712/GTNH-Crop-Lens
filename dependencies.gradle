@@ -1,0 +1,11 @@
+def mods = file(findProperty('gtnhModsDir') ?:
+    "${System.getenv('APPDATA')}/red.ghs.axolotl/profiles/GT_New_Horizons_2.8.4_Java_8/mods")
+def packJars = ['industrialcraft-2-2.2.828-experimental.jar', 'Waila-1.8.15.jar'].collect { new File(mods, it) }
+packJars.each {
+    if (!it.isFile()) throw new GradleException("Missing ${it}. Set -PgtnhModsDir=<GTNH 2.8.4 mods directory>")
+}
+
+dependencies {
+    compileOnly rfg.deobf(files(packJars[0]))
+    compileOnly files(packJars[1])
+}
