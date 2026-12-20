@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "${modId}",
+    "name": "${modName}",
+    "description": "Client-side crop names, stats and configurable totals for Crops NH and Waila in GTNH 2.9.3.",
+    "version": "${modVersion}",
+    "mcversion": "${minecraftVersion}",
+    "authorList": [],
+    "dependencies": ["Waila", "cropsnh"]
+  }
+]

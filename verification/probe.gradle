@@ -1,0 +1,11 @@
+// Only for an isolated client. Package the probe separately from the normal mod.
+allprojects {
+    afterEvaluate {
+        def mods = file(findProperty('gtnhModsDir') ?:
+            "${System.getenv('APPDATA')}/red.ghs.axolotl/profiles/GT_New_Horizons_2.9.3_Java_17-26/mods")
+        dependencies.add('compileOnly', files(new File(mods, 'chromatictooltips-1.0.39-GTNH.jar')))
+        sourceSets.main.java.srcDir('verification/java')
+        tasks.named('jar') { archiveBaseName.set('ProbeBuild') }
+        tasks.named('reobfJar') { archiveBaseName.set('ProbeBuild') }
+    }
+}

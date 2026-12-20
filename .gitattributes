@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+src/main/java/**/*.java text eol=crlf
+*.lang text eol=crlf whitespace=-blank-at-eol
+verification/*.txt text eol=crlf
+releases/**/SHA256SUMS.txt text eol=crlf
+*.jar binary
+*.png binary

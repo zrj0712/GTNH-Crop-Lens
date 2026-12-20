@@ -1,0 +1,2 @@
+GTNHCropLens-2.9.x-1.1.0.jar, 9 production classes, Java 8, zh_CN + en_US
+SHA-256: 13d67b341dfadc79ecbb6ba5098fb490ffce540fccafddfcb9e1ed7d690c8d54

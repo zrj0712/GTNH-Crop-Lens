@@ -1,0 +1,106 @@
+PASS Chinese language
+PASS Waila options
+Config key: 67
+PASS config key registered
+PASS GUI initialized and rendered
+SEED [未知种子, §6油菜 (等级 4)§r, §6- 生长速度：5§r, §6- 产量：6§r, §6- 抗性：7§r, §6- 总值：11+7§r]
+PASS seed NBT unchanged
+PASS seed total once
+PASS unknown seed gold rows
+SEED [未知种子, §7扫描以查看状态§r]
+PASS missing seed field
+PASS all Waila providers
+HUD [§f未知种子, §6油菜 (等级 4)§r][土壤——肥料：0 水分：0 除草剂：0, §c生病了，无法生长！§r, §6状态——生长速度：5 产量：6 抗性：7  总值：11+7§r, ¤¦a{waila.cropsnh.cropStick.progress09000}, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+PASS stick NBT unchanged
+PASS name + tier
+PASS total once
+PASS gold only for unscanned
+PASS sickness and progress
+PASS all Waila providers
+HUD [§f未知种子, §6油菜 (等级 4)§r][土壤——肥料：0 水分：0 除草剂：0, §c生病了，无法生长！§r, §6状态——生长速度：5 产量：6 抗性：7  总值：11+7§r, ¤¦a{waila.cropsnh.cropStick.progress010}, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+PASS stick NBT unchanged
+PASS name + tier
+PASS total once
+PASS gold only for unscanned
+PASS sickness and progress
+SEED [油菜种子, §a- 生长速度：5§r, §a- 产量：6§r, §a- 抗性：7§r, §7- 总值：11+7§r, 等级：4, 可在耕地上生长]
+PASS seed NBT unchanged
+PASS seed total once
+PASS native stats and Tt position
+PASS all Waila providers
+HUD [§f油菜种子 (等级 4)][土壤——肥料：0 水分：0 除草剂：0, 状态——生长速度：5 产量：6 抗性：7  总值：11+7, §c生病了，无法生长！§r, ¤¦a{waila.cropsnh.cropStick.progress09001}, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+PASS stick NBT unchanged
+PASS name + tier
+PASS total once
+PASS gold only for unscanned
+PASS sickness and progress
+PASS all Waila providers
+HUD [§f油菜种子 (等级 4)][土壤——肥料：0 水分：0 除草剂：0, 状态——生长速度：5 产量：6 抗性：7  总值：11+7, §c生病了，无法生长！§r, ¤¦a{waila.cropsnh.cropStick.progress010}, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+PASS stick NBT unchanged
+PASS name + tier
+PASS total once
+PASS gold only for unscanned
+PASS sickness and progress
+SEED [未知种子, §6油菜 (等级 4)§r, §6- 生长速度：5§r, §6- 产量：6§r, §6- 抗性：7§r, §6- 总值：9.8+7§r]
+PASS weighted seed
+PASS all Waila providers
+HUD [§f未知种子, §6油菜 (等级 4)§r][土壤——肥料：0 水分：0 除草剂：0, §6状态——生长速度：5 产量：6 抗性：7  总值：9.8+7§r, ¤¦a{waila.cropsnh.cropStick.progress09000}, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+PASS weighted stick
+PASS persistence
+PASS zero divisor fallback
+SEED [未知种子, §6油菜 (等级 4)§r, §6- 生长速度：31§r, §6- 产量：31§r, §6- 抗性：31§r, §6- 总值：62+31§r]
+PASS max seed
+SEED [无效种子, §7扫描以查看状态§r]
+PASS unknown id
+SEED [杂草种子, 等级：1, 可在任意土壤中生长]
+PASS weed seed
+PASS all Waila providers
+HUD [§f草][土壤——肥料：0 水分：0 除草剂：0, 杂草 ── §c野火烧的尽§r, ¤¦a{waila.cropsnh.cropStick.progress06000}, §2✔§r 目前能否挖掘 §4✂]
+PASS weed
+PASS all Waila providers
+HUD [§f作物架][未种植作物, 土壤——肥料：0 水分：0 除草剂：0, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+PASS empty
+PASS all Waila providers
+HUD [§f作物架][未种植作物, 土壤——肥料：0 水分：0 除草剂：0, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+PASS cross
+PASS all Waila providers
+HUD [§f未知种子][土壤——肥料：0 水分：0 除草剂：0, §7扫描以查看状态§r, ¤¦a{waila.cropsnh.cropStick.progress09000}, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+PASS stale same crop
+PASS all Waila providers
+HUD [§f未知种子, §6油菜 (等级 4)§r][土壤——肥料：0 水分：0 除草剂：0, §6状态——生长速度：5 产量：6 抗性：7  总值：11+7§r, ¤¦a{waila.cropsnh.cropStick.progress09000}, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+PASS different target
+PASS all Waila providers
+HUD [§f未知种子][土壤——肥料：0 水分：0 除草剂：0, §7扫描以查看状态§r, ¤¦a{waila.cropsnh.cropStick.progress09000}, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+PASS incomplete response
+PASS all Waila providers
+HUD [§f未知种子][土壤——肥料：0 水分：0 除草剂：0, §7扫描以查看状态§r, ¤¦a{waila.cropsnh.cropStick.progress010}, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+PASS missing migration payload
+PASS all Waila providers
+HUD [§f未知种子, §6油菜 (等级 4)§r][土壤——肥料：0 水分：0 除草剂：0, §6状态——生长速度：5 产量：6 抗性：7  总值：11+7§r, ¤¦a{waila.cropsnh.cropStick.progress9009000}, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+PASS fully grown
+PASS all Waila providers
+HUD [§f未知种子][土壤——肥料：0 水分：0 除草剂：0, §6状态——生长速度：5 产量：6 抗性：7  总值：11+7§r, ¤¦a{waila.cropsnh.cropStick.progress9009000}, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+PASS hide name only
+PASS all Waila providers
+HUD [§f未知种子, §6油菜 (等级 4)§r][土壤——肥料：0 水分：0 除草剂：0, §7扫描以查看状态§r, ¤¦a{waila.cropsnh.cropStick.progress9009000}, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+PASS hide stats only
+PASS all Waila providers
+HUD [§f油菜种子 (等级 4)][土壤——肥料：0 水分：0 除草剂：0, 状态——生长速度：5 产量：6 抗性：7  总值：11+7, ¤¦a{waila.cropsnh.cropStick.progress09001}, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+CHROMATIC [§a- 生长速度：5§r, §a- 产量：6§r, §a- 抗性：7§r, §7- 总值：11+7§r, 等级：4, 可在耕地上生长]
+PASS Chromatic Tooltips true
+PASS all Waila providers
+HUD [§f未知种子, §6油菜 (等级 4)§r][土壤——肥料：0 水分：0 除草剂：0, §6状态——生长速度：5 产量：6 抗性：7  总值：11+7§r, ¤¦a{waila.cropsnh.cropStick.progress09000}, §2✔§r 目前能否挖掘, 所需工具: §4斧]
+CHROMATIC [§6油菜 (等级 4)§r, §6- 生长速度：5§r, §6- 产量：6§r, §6- 抗性：7§r, §6- 总值：11+7§r]
+PASS Chromatic Tooltips false
+PASS HUD and seed tooltip rendered
+PASS English resources
+PASS all Waila providers
+HUD [§fCanola Seeds (Tier 4)][Soil -- Fertilizer: 0  Water: 0  Weed-EX: 0, Stats -- Growth: 5  Gain: 6  Resistance: 7  Total: 11+7, ¤¦a{waila.cropsnh.cropStick.progress09001}, §2✔§r Currently Harvestable, Effective Tool : §4Axe]
+CHROMATIC [§a- Growth: 5§r, §a- Gain: 6§r, §a- Resistance: 7§r, §7- Tt 11+7§r, Tier: 4, Grows on farmland]
+PASS Chromatic Tooltips true
+PASS all Waila providers
+HUD [§fUnknown Seeds, §6Canola (Tier 4)§r][Soil -- Fertilizer: 0  Water: 0  Weed-EX: 0, §6Stats -- Growth: 5  Gain: 6  Resistance: 7  Total: 11+7§r, ¤¦a{waila.cropsnh.cropStick.progress09000}, §2✔§r Currently Harvestable, Effective Tool : §4Axe]
+CHROMATIC [§6Canola (Tier 4)§r, §6- Growth: 5§r, §6- Gain: 6§r, §6- Resistance: 7§r, §6- Tt 11+7§r]
+PASS Chromatic Tooltips false
+PASS HUD and seed tooltip rendered
+PASS=74 FAIL=0

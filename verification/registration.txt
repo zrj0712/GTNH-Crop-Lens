@@ -1,0 +1,5 @@
+[23:43:07] [RFB-Main/INFO] [FML/]: Java is OpenJDK 64-Bit Server VM, version 25.0.4.1, running on Windows 11:amd64:10.0, installed at C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot
+[23:43:20] [Client thread/DEBUG] [FML/]: 	gtnhcropinfo(GTNH Crop Lens:1.1.0): GTNHCropLens-2.9.x-1.1.0.jar (required-after:Waila;required-after:cropsnh)
+[23:44:12] [Client thread/INFO] [Waila/Waila]: Success in registering cropsnh
+[23:44:12] [Client thread/INFO] [Waila/Waila]: Success in registering gtnhcropinfo
+[23:44:13] [Client thread/TRACE] [gtnhcropinfo/gtnhcropinfo]: Sent event FMLLoadCompleteEvent to mod gtnhcropinfo

@@ -1,0 +1,10 @@
+def mods = file(findProperty('gtnhModsDir') ?:
+    "${System.getenv('APPDATA')}/red.ghs.axolotl/profiles/GT_New_Horizons_2.9.3_Java_17-26/mods")
+def packJars = ['cropsnh-2.0.143.jar', 'Waila-1.19.37.jar'].collect { new File(mods, it) }
+packJars.each {
+    if (!it.isFile()) throw new GradleException("Missing ${it}. Set -PgtnhModsDir=<GTNH 2.9.3 mods directory>")
+}
+
+dependencies {
+    compileOnly files(packJars)
+}
